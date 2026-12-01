@@ -10,3 +10,4 @@ SELECT name, value_in_use
 FROM sys.configurations
 WHERE name IN (N'max server memory (MB)', N'max degree of parallelism', N'cost threshold for parallelism');
 GO
+
