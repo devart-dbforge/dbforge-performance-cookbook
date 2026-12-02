@@ -1,0 +1,2 @@
+metric_id,case_id,variant,metric,value,text_value,recorded_at
+3,2.2,A,duplicate_found,,person.big_person: ix_ln1 = ix_ln2 (last_name),2026-11-02 17:44:45.292
