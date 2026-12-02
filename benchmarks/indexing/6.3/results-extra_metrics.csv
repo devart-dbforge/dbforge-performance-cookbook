@@ -1,0 +1,7 @@
+metric_id,case_id,variant,metric,value,text_value,recorded_at
+14,6.3,A,index_used,,read: [ix_status] (Index Seek),2026-11-02 18:06:26.530
+15,6.3,B,index_used,,read: [ix_status] (Index Seek),2026-11-02 18:06:26.530
+16,6.3,B,index_used,,param: [pk_big_orders] (Clustered Index Scan),2026-11-02 18:06:26.530
+17,6.3,B,index_used,,param: [pk_big_orders] (Clustered Index Scan),2026-11-02 18:06:26.530
+18,6.3,B,index_used,,param-recompile: [ix_status] (Index Seek),2026-11-02 18:06:26.530
+19,6.3,B,index_used,,param-recompile: [pk_big_orders] (Clustered Index Scan),2026-11-02 18:06:26.530

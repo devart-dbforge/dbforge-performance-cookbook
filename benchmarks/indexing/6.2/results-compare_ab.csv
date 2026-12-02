@@ -1,0 +1,2 @@
+case_id,workload,cache_state,a_median_ms,b_median_ms,speedup_a_over_b,duration_change_pct,a_cpu_ms,b_cpu_ms,a_logical_reads,b_logical_reads,reads_ratio,a_physical_reads,b_physical_reads,a_log_mb,b_log_mb,log_change_pct,a_spread_pct,b_spread_pct
+6.2,main,asis,5078.000000,18283.000000,0.277744,260.043324,4793.000000,17872.000000,3087359.000000,3236440.000000,0.953937,0.000000,0.000000,246.335938,388.042969,57.525927,4.785349,1.662747

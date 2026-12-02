@@ -1,0 +1,6 @@
+state_id,case_id,variant,table_name,index_name,index_type,index_depth,avg_fragmentation_percent,avg_page_space_used_percent,page_count,size_mb,record_count,ghost_record_count,recorded_at
+74,6.4,A,sales.big_orders,pk_big_orders,CLUSTERED INDEX,3,0.000000,98.566840,83334,651.05,4998000,0,2026-11-02 18:06:34.202
+75,6.4,B,sales.big_orders,pk_big_orders,CLUSTERED INDEX,3,0.000000,98.566840,83334,651.05,4998000,0,2026-11-02 18:06:46.633
+76,6.4,B,sales.big_orders,ncci_big_orders,NONCLUSTERED INDEX,0,0.000000,0.000000,0,0.00,0,0,2026-11-02 18:06:46.633
+77,6.4,B,sales.big_orders,ncci_big_orders,NONCLUSTERED INDEX,0,0.000000,0.000000,0,0.00,0,0,2026-11-02 18:06:46.633
+78,6.4,B,sales.big_orders,ncci_big_orders,NONCLUSTERED INDEX,0,0.000000,0.000000,0,0.00,0,0,2026-11-02 18:06:46.633

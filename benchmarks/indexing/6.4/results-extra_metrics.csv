@@ -1,0 +1,6 @@
+metric_id,case_id,variant,metric,value,text_value,recorded_at
+20,6.4,B,ncci_size_mb,30.4134,row groups and rows in sys.column_store_row_groups,2026-11-02 18:06:50.794
+21,6.4,B,ncci_row_groups,6.0000,,2026-11-02 18:06:50.794
+22,6.4,B,ncci_rows,5000000.0000,,2026-11-02 18:06:50.794
+23,6.4,A,exec_mode,,Hash Match=Batch; Clustered Index Scan=Batch,2026-11-02 18:06:50.798
+24,6.4,B,exec_mode,,Hash Match=Batch; Index Scan=Batch,2026-11-02 18:06:50.798

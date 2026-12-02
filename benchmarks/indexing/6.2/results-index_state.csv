@@ -1,0 +1,3 @@
+state_id,case_id,variant,table_name,index_name,index_type,index_depth,avg_fragmentation_percent,avg_page_space_used_percent,page_count,size_mb,record_count,ghost_record_count,recorded_at
+68,6.2,A,sales.k_identity,pk_k_identity,CLUSTERED INDEX,3,0.365988,99.456387,16394,128.08,1000400,0,2026-11-02 18:01:52.974
+69,6.2,B,sales.k_guid,pk_k_guid,CLUSTERED INDEX,3,99.232727,69.004201,25936,202.63,1008800,0,2026-11-02 18:03:26.884
