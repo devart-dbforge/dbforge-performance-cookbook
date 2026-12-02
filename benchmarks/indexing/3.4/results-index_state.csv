@@ -1,0 +1,5 @@
+state_id,case_id,variant,table_name,index_name,index_type,index_depth,avg_fragmentation_percent,avg_page_space_used_percent,page_count,size_mb,record_count,ghost_record_count,recorded_at
+48,3.4,A,person.big_person_frag,pk_big_person_frag,CLUSTERED INDEX,3,0.370977,98.734964,48251,376.96,2006100,0,2026-11-02 17:47:37.507
+49,3.4,A,person.big_person_frag,ix_big_person_frag_email,NONCLUSTERED INDEX,4,99.254815,68.976723,20666,161.45,1974000,0,2026-11-02 17:47:37.507
+50,3.4,B,person.big_person_frag,pk_big_person_frag,CLUSTERED INDEX,3,0.370977,98.734964,48251,376.96,2006100,0,2026-11-02 17:47:44.467
+51,3.4,B,person.big_person_frag,ix_big_person_frag_email,NONCLUSTERED INDEX,3,0.020848,99.579936,14390,112.42,2001600,0,2026-11-02 17:47:44.467

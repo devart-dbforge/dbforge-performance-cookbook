@@ -1,0 +1,3 @@
+case_id,workload,cache_state,a_median_ms,b_median_ms,speedup_a_over_b,duration_change_pct,a_cpu_ms,b_cpu_ms,a_logical_reads,b_logical_reads,reads_ratio,a_physical_reads,b_physical_reads,a_log_mb,b_log_mb,log_change_pct,a_spread_pct,b_spread_pct
+3.1,main,cold,42.782000,13.667000,3.130314,-68.054322,40.011000,12.806000,646.000000,455.000000,1.419780,4468.000000,473.000000,0.000000,0.000000,,27.705577,4.909636
+3.1,main,warm,12.273000,10.599000,1.157939,-13.639697,12.272000,10.599000,646.000000,455.000000,1.419780,0.000000,0.000000,0.000000,0.000000,,10.274586,5.415605

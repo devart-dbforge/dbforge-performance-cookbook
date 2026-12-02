@@ -1,0 +1,3 @@
+metric_id,case_id,variant,metric,value,text_value,recorded_at
+6,4.1,A,estimated_rows,1.0000,Nested Loops / Index Seek,2026-11-02 17:59:06.464
+7,4.1,B,estimated_rows,1000000.0000,Parallelism / Clustered Index Scan,2026-11-02 17:59:06.464
