@@ -105,7 +105,7 @@ Every case passed four gates before its numbers were used:
 2. **Spread.**
    - REPEAT if the relative spread exceeds 20% **and** its absolute spread exceeds 0.5 ms.; EXPLAIN if it is above 15 %.
    - The 0.5 ms threshold is part of the benchmark protocol. For very short queries, the report emphasizes logical reads.
-   - Every variant above 15 % is listed with its cause in the [spread report](spread-report.md).
+   - Every variant above 15 % is listed with its cause in the [spread report](Spread-Report.md).
    - All cases were run in two complete passes. The A/B ratio agrees within ±10 % in 34 of 41 comparisons.
 3. **Expected plan.** Actual plans are captured for every case except 6.2 (1,000 statements per run) and Group 5.
 4. **One environment.** A single environment record: the same version, CU and settings throughout.
